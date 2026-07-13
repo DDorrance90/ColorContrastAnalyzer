@@ -8,8 +8,7 @@
 
 #define AppName "Color Contrast Analyzer"
 #define AppExe "ColorContrastAnalyzer.exe"
-; TODO: replace OWNER/REPO with your GitHub path
-#define AppURL "https://github.com/OWNER/REPO"
+#define AppURL "https://github.com/DDorrance90/ColorContrastAnalyzer"
 
 [Setup]
 ; Keep this GUID stable across releases so upgrades replace the old install.
