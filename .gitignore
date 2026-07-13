@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# IDE / user files
+*.user
+.vs/
+
+# Release artifacts (dotnet publish, Inno Setup, portable zip)
+publish/
+installer/Output/
+ColorContrastAnalyzer-*-portable.zip

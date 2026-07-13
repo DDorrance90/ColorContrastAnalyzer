@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorContrastAnalyzer", "ColorContrastAnalyzer\ColorContrastAnalyzer.csproj", "{BEBDC6BA-ADC6-457B-B42D-0479A0F2CB7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorContrastAnalyzer.Tests", "ColorContrastAnalyzer.Tests\ColorContrastAnalyzer.Tests.csproj", "{D07918CB-0D20-4DC7-AF3F-A1B45738DA3F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEBDC6BA-ADC6-457B-B42D-0479A0F2CB7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEBDC6BA-ADC6-457B-B42D-0479A0F2CB7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEBDC6BA-ADC6-457B-B42D-0479A0F2CB7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEBDC6BA-ADC6-457B-B42D-0479A0F2CB7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D07918CB-0D20-4DC7-AF3F-A1B45738DA3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D07918CB-0D20-4DC7-AF3F-A1B45738DA3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D07918CB-0D20-4DC7-AF3F-A1B45738DA3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D07918CB-0D20-4DC7-AF3F-A1B45738DA3F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

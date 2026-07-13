@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ColorContrastAnalyzer</RootNamespace>
+    <AssemblyName>ColorContrastAnalyzer</AssemblyName>
+    <Version>1.0.0</Version>
+
+    <!-- App identity & release metadata -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Product>Color Contrast Analyzer</Product>
+    <Description>WCAG color contrast analyzer with a DPI-correct, hover-proof screen eyedropper.</Description>
+    <Copyright>Copyright © Color Contrast Analyzer contributors. Licensed under GPL-3.0-or-later.</Copyright>
+
+    <!-- The DPI fix lives here + in app.manifest. PerMonitorV2 is what makes the
+         eyedropper read true physical pixels on mixed-DPI multi-monitor setups. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <!-- Lets the project compile (not run) on non-Windows hosts for CI/verification. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <!-- UI glyph icons, embedded so they survive single-file publish. LogicalName keeps
+       the lookup key stable (just the file name) regardless of folder/namespace. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\icons\pick.png"><LogicalName>pick.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\icons\swap.png"><LogicalName>swap.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\icons\check.png"><LogicalName>check.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\icons\cross.png"><LogicalName>cross.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\icons\copy.png"><LogicalName>copy.png</LogicalName></EmbeddedResource>
+  </ItemGroup>
+
+</Project>
