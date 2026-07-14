@@ -95,6 +95,10 @@ internal sealed class EyedropperController : IDisposable
         p.X = Math.Clamp(p.X, b.Left, b.Right - 1);
         p.Y = Math.Clamp(p.Y, b.Top, b.Bottom - 1);
 
+        // Fold the clamped position back into the nudge offset so it never
+        // accumulates past the screen edge. Otherwise a nudge pushed off-screen
+        // has to be "unwound" before the sample point moves again.
+        _nudge = new Size(p.X - cursor.X, p.Y - cursor.Y);
 
         if (_hasFrame && p == _samplePoint) return;
         _samplePoint = p;
